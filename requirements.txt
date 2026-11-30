@@ -14,7 +14,7 @@ gpiozero==2.0.1.post3
 h11==0.16.0
 httpcore==1.0.9
 identify==2.6.20
-httpx==0.28.1
+httpx==0.29.0
 idna==3.20
 importlib-metadata==10.2.0
 netifaces==0.11.0
