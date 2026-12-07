@@ -23,7 +23,7 @@ pigpio==1.78
 pkg-resources==0.0.0
 platformdirs==4.14.8
 pre-commit==4.7.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 rfc3986==2.0.0
 RPi.GPIO==0.7.1
 RPLCD==1.4.0
